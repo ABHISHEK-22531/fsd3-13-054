@@ -22,3 +22,21 @@ product.slice(item,1)
 console.log('products remaining:',product);
 return true;
 };
+
+export const updateProduct = (pid,upadteItem)=>{
+    const item =product.findIndex((prd) => prd.id ===pid);
+    if(item==-1){
+        return false;
+    }
+    updateItem.id=pid;
+    product[item]=upadteItem;
+    return updateItem;
+    
+};
+export const getProductById=(pid)=>{
+    const index =product.findIndex((prd)=>prd.id === pid);
+    if(index ==1){
+        return false;
+    }
+    return [product[index]];
+};

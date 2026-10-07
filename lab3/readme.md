@@ -60,3 +60,12 @@ is used to tell the clinet , the tyo=pe of data by the server it may be html fil
 4. text/css -> stylesheet
 5. application/auth -> for tokens 
    the headers can be set by  res object at server side by two ways
+
+## Get 
+- no parameter passed to the server  when we recieve all items.
+## POST
+- to add records we pass the value from body section in JSON format of api tester
+## Delete
+- to delete any product er pass parameter that is id of the productfrom url
+## update 
+- to update any product we pass id from url and data to update 
